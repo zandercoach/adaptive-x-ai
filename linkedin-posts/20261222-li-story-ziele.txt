@@ -3,7 +3,7 @@ LINKEDIN POST (Track A — leadership story, German)
 
 Im Juli hat sich mein KI-Agent mitten in einem großen Refactoring verabschiedet: Token-Limit, das Compacting scheiterte, der Zwischenstand war weg. Meine Lehre damals: kleinere Ziele, mehr Checkpoints, enger führen.
 
-Ende November habe ich mit Claude an meinem Chronicler gearbeitet, einem kleinen Programm, das aus den Daten einer Rollenspiel-Kampagne eine Chronik als Website erzeugt. Diesmal lief es deutlich runder: kleinere Arbeitspakete, ein neueres Modell, weniger Fehler. Claude läuft inzwischen auf einem neueren Modell. Das Dazulernen musste ich selbst erledigen 😉
+Ende November habe ich mit Claude an meinem Chronicler gearbeitet, einem kleinen Programm, das aus den Daten einer Rollenspiel-Kampagne eine Chronik als Website erzeugt. Diesmal lief es deutlich runder: kleinere Arbeitspakete, weniger Fehler. Claude läuft inzwischen auf einem neueren Modell. Das Dazulernen musste ich selbst erledigen 😉
 
 Und es gab einen Rahmen. Jede Änderung prüft jetzt ein automatischer Vergleich gegen siebzehn freigegebene Seiten, und jede kommt einzeln zu mir auf den Tisch. Ich schaue mir also die erzeugten Seiten an, nicht den Code. Genau dabei fiel mir auf, was ich eigentlich wollte: echte Namen statt „Test-Member", eine deutsche Beispielchronik, eine eigene Konfiguration je Instanz. Ich habe Ziele genannt, keine Schrittfolgen. Den Weg hat Claude gefunden, und der Vergleich hat gezeigt, was jede Änderung berührt.
 
