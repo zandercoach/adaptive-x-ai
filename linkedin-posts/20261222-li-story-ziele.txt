@@ -1,0 +1,24 @@
+LINKEDIN POST (Track A — leadership story, German)
+===================================================
+
+Im Juli hat sich mein KI-Agent mitten in einem großen Refactoring verabschiedet: Token-Limit, das Compacting scheiterte, der Zwischenstand war weg. Meine Lehre damals: kleinere Ziele, mehr Checkpoints, enger führen.
+
+Ende November habe ich mit Claude an meinem Chronicler gearbeitet, einem kleinen Programm, das aus den Daten einer Rollenspiel-Kampagne eine Chronik als Website erzeugt. Diesmal lief es deutlich runder: kleinere Arbeitspakete, weniger Fehler. Claude läuft inzwischen auf einem neueren Modell. Das Dazulernen musste ich selbst erledigen 😉
+
+Und es gab einen Rahmen. Jede Änderung prüft jetzt ein automatischer Vergleich gegen siebzehn freigegebene Seiten, und jede kommt einzeln zu mir auf den Tisch. Ich schaue mir also die erzeugten Seiten an, nicht den Code. Genau dabei fiel mir auf, was ich eigentlich wollte: echte Namen statt „Test-Member", eine deutsche Beispielchronik, eine eigene Konfiguration je Instanz. Ich habe Ziele genannt, keine Schrittfolgen. Den Weg hat Claude gefunden, und der Vergleich hat gezeigt, was jede Änderung berührt.
+
+Für mich heißt das inzwischen: Beim agentischen Coden helfen Ziele mehr als Schritt-für-Schritt-Anweisungen, solange ein passender Rahmen für Codequalität, Wartbarkeit und Erweiterbarkeit sorgt. Ein großer Teil dieses Rahmens fehlt beim Chronicler noch, den baue ich als Nächstes. Bei meiner Website steht er schon, und dort geht manches schon schneller.
+
+Wo gibst du heute Ziele statt Schrittfolgen vor, und welcher Rahmen macht das bei dir erst möglich?
+
+Die Geschichte stammt aus meiner Lernreise adaptive-x-ai: KI und Business Model, Operating Model, Leadership Model.
+
+Übrigens: Auch bei diesem Text und seinem Bild hat KI mitgearbeitet, geprüft habe ich beides selbst, bevor es rausging. Die Arbeit lässt sich teilen, die Verantwortung dafür nicht.
+
+#Führung #Zielorientiert #AgenticCoding #KI #AdaptiveOrganisationen
+
+
+ERSTER KOMMENTAR (direkt nach dem Posten einfügen)
+===================================================
+
+Das öffentliche Zuhause der Lernreise, mit Link zum vollständigen (englischen) Journal: https://adaptive-x-ai.org
